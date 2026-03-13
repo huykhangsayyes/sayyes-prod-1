@@ -4,7 +4,11 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'Tấn Phú & Thu Cúc',
   description: 'Tấn Phú & Thu Cúc',
-  icons: { icon: '/favicon.ico' },
+  icons: {
+    icon: '/full_SIZE.png',        // ← Icon chính cho tab
+    shortcut: '/full_SIZE.png',
+    apple: '/full_SIZE.png',       // ← Hỗ trợ tốt hơn trên iPhone
+  },
 };
 
 export default function RootLayout({

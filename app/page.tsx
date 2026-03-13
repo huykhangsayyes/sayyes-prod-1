@@ -203,10 +203,10 @@ export default function WeddingGallery() {
             animate={{ scale: 1, opacity: 1 }}
             style={{
               backgroundColor: '#f5fdff',
-              width: 'min(380px, 95vw)',
+              width: 'min(340px, 92vw)',
               maxWidth: '380px',
               borderRadius: '24px',
-              padding: '28px 20px',
+              padding: '24px 18px',
               textAlign: 'center',
               boxShadow: '0 20px 60px rgba(0,0,0,0.35)',
               position: 'relative',
@@ -232,8 +232,8 @@ export default function WeddingGallery() {
             <Image
               src="/QR-cut.jpg"
               alt="QR nhận tiền"
-              width={280}
-              height={280}
+              width={240}
+              height={240}
               sizes="(max-width: 768px) 85vw, 280px"
               style={{ borderRadius: '16px', margin: '0 auto 20px', boxShadow: '0 8px 25px rgba(0,0,0,0.15)', maxWidth: '85%', height: 'auto' }}
             />
